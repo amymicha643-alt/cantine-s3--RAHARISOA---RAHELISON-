@@ -7,8 +7,8 @@
 
 | N° | Date | Outil | Demande (résumé) | Réponse : gardée, modifiée ou rejetée (pourquoi) | Vérification faite | Hash du commit |
 |---|---|---|---|---|---|---|
-| 1 | 2026-12-18 | Claude | Aide à comprendre le sujet et ce que A a fait (R1, R2, route) | Gardée : explications utiles pour situer mon travail | Lu moi-même le code de A | |
-| 2 | 2026-12-18 | Claude | Code de R3 et R4 et endroit où le placer | Gardée, adaptée au code de A (réutilise `dateValide`) | Tests N1-15 à N1-24 dans le navigateur | <hash T3> |
+| 1 | 2026-12-18 15:15| Claude | Aide à comprendre le sujet et ce que A a fait (R1, R2, route) | Gardée : explications utiles pour situer mon travail | Lu moi-même le code de A | |
+| 2 | 2026-12-18 15:15| Claude | Code de R3 et R4 et endroit où le placer | Gardée, adaptée au code de A (réutilise `dateValide`) | Tests N1-15 à N1-24 dans le navigateur | <hash T3> |
 
 ## Bilan personnel
 

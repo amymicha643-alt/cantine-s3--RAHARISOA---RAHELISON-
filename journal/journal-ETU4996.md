@@ -10,8 +10,8 @@
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | Lecture du code de A (T1, T2) et recherche de l'endroit où écrire mon travail | | | B a relu A : <remarque> |
-| 2026-12-18 | T3 : délai R3 et disponibilité R4 (`src/Disponibilite.php`, appel dans `public/index.php`) | <hash> | N1-15 à N1-24 | A : <remarque> |
+| 2026-12-18 15:42 | Lecture du code de A (T1, T2) et recherche de l'endroit où écrire mon travail |a4c2783| | B a relu A : <remarque> |
+| 2026-12-18 15:42| T3 : délai R3 et disponibilité R4 (`src/Disponibilite.php`, appel dans `public/index.php`) |a4c2783| N1-15 à N1-24 | A : <remarque> |
 
 ## Difficultés rencontrées
 
