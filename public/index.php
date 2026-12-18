@@ -6,8 +6,26 @@ require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../src/Validation.php';
 require_once __DIR__ . '/../src/Disponibilite.php';
 require_once __DIR__ . '/../src/Calcul.php';
+require_once __DIR__ . '/../src/Annulation.php';
 
 use App\Database;
+
+Flight::route('POST /annuler/@id', function (string $id) {
+    $donnees  = Flight::request()->data->getData();
+    $dateJour = trim((string) ($donnees['date_jour'] ?? ''));
+
+    $pdo = Database::connexion();
+    [$message, $type] = annulerReservation($pdo, $id, $dateJour);
+
+    Flight::render('accueil', [
+        'reservations' => $pdo->query('SELECT * FROM reservations ORDER BY date_debut, id')->fetchAll(),
+        'menus' => $pdo->query('SELECT code, libelle, prix FROM menus ORDER BY prix')->fetchAll(),
+        'message' => $message,
+        'type' => $type,
+        'saisie' => [],
+        'dateJour' => $dateJour !== '' ? $dateJour : '2026-03-02',
+    ]);
+});
 
 Flight::set('flight.views.path', __DIR__ . '/../views');
 
@@ -23,6 +41,7 @@ Flight::route('GET /', function () {
         'dateJour' => '2026-03-02',
     ]);
 });
+
 
 Flight::route('POST /reserver', function () {
     $donnees  = Flight::request()->data->getData();
