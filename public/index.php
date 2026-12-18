@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../src/Validation.php';
+require_once __DIR__ . '/../src/Disponibilite.php';
 
 use App\Database;
 
@@ -34,7 +35,9 @@ Flight::route('POST /reserver', function () {
     $pdo = Database::connexion();
 
     $erreur = controlerR1($pdo, $client, $couverts, $menu)
-           ?? controlerR2($debut, $fin);
+        ?? controlerR2($debut, $fin)
+        ?? controlerR3($dateJour, $debut)
+        ?? controlerR4($pdo, $debut, $fin, (int) $couverts);
 
     if ($erreur === null) {
         $stmt = $pdo->prepare(
