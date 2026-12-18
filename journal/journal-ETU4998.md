@@ -19,7 +19,7 @@ Une ligne par tâche (ou par correction importante).
 | 2026-12-18 14:52| T2 : R1 et R2 | <hash> 4f8fb42  | N1-01 à N1-08, N1-10 à N1-14 | B : <remarque> |
 | 2026-12-1816h00 | T4 : jeux d'essai du niveau 1 sur le code de B (R3 et R4) | <hash T4> 5d6f927 | N1-15 à N1-24 | Relu le code de B : <remarque> |
 | 2026-12-18  16:21| T6 (correction) : <ce que tu as corrigé> | <hash> 7b92997 | <cas retesté> | |
-| 2026-12-18 16:41| T7 : jeux d'essai niveau 2 sur le code de B (R5 à R7) | <hash> | N2-01 à N2-09 (seulement ceux réussis) | Relu le code de B : <remarque> |
+| 2026-12-18 16:41| T7 : jeux d'essai niveau 2 sur le code de B (R5 à R7) | <hash> edd237f| N2-01 à N2-09 (seulement ceux réussis) | Relu le code de B : <remarque> |
 | 2026-12-18  16:41| T8 :  journaux finaux, étiquette `niveau-2`, vérification du dépôt en ligne  | <hash> | test reussis |  test le code de B |
 
 
