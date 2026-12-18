@@ -5,6 +5,7 @@ declare(strict_types=1);
 require __DIR__ . '/../vendor/autoload.php';
 require_once __DIR__ . '/../src/Validation.php';
 require_once __DIR__ . '/../src/Disponibilite.php';
+require_once __DIR__ . '/../src/Calcul.php';
 
 use App\Database;
 
@@ -40,10 +41,19 @@ Flight::route('POST /reserver', function () {
         ?? controlerR4($pdo, $debut, $fin, (int) $couverts);
 
     if ($erreur === null) {
+        $stmtPrix = $pdo->prepare('SELECT prix FROM menus WHERE code = :code');
+        $stmtPrix->execute([':code' => $menu]);
+        $prix = (int) $stmtPrix->fetchColumn();
+
+        $jours = (int) (new DateTime($debut))->diff(new DateTime($fin))->days + 1;
+        $ecart = (int) (new DateTime($dateJour))->diff(new DateTime($debut))->format('%r%a');
+
+        $montant = calculerMontant((int) $couverts, $jours, $prix, $ecart);
+
         $stmt = $pdo->prepare(
             "INSERT INTO reservations
                 (client, menu, couverts, date_debut, date_fin, montant, statut, date_reservation)
-             VALUES (:client, :menu, :couverts, :debut, :fin, 0, 'confirmee', :jour)"
+             VALUES (:client, :menu, :couverts, :debut, :fin, :montant, 'confirmee', :jour)"
         );
         $stmt->execute([
             ':client'   => $client,
@@ -52,8 +62,9 @@ Flight::route('POST /reserver', function () {
             ':debut'    => $debut,
             ':fin'      => $fin,
             ':jour'     => $dateJour,
+            ':montant'  => $montant,
         ]);
-        $message = 'Réservation enregistrée.';
+        $message = 'Réservation enregistrée. Montant : ' . number_format($montant, 0, ',', ' ') . ' Ar.';
         $type = 'succes';
         $saisie = [];            // formulaire vidé après un succès
     } else {
