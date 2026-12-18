@@ -1,4 +1,5 @@
 <?php
+// T2 - R1 : vérifie le nom (1 à 40 caractères), les couverts (entier de 1 à 50) et le menu.
 function controlerR1(PDO $pdo, string $client, string $couverts, string $menu): ?string
 {
     $longueur = mb_strlen($client);
