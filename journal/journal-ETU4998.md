@@ -15,8 +15,10 @@ Une ligne par tâche (ou par correction importante).
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 13:45 | Dépôt public créé, premier commit « Projet de départ » (refait avec `git init` dans le dossier du projet) | <hash> 0c32355 | Page d'accueil affichée | B a cloné le dépôt et lancé la page : <remarque> |
-| 2026-12-18  14:52| T1 : route `POST /reserver` | <hash> | N1-09, N1-14 | B : <remarque> |
-| 2026-12-18 14:52| T2 : R1 et R2 | <hash> | N1-01 à N1-08, N1-10 à N1-14 | B : <remarque> |
+| 2026-12-18  14:52| T1 : route `POST /reserver` | <hash>  4420e2d| N1-09, N1-14 | B : <remarque> |
+| 2026-12-18 14:52| T2 : R1 et R2 | <hash> 4f8fb42  | N1-01 à N1-08, N1-10 à N1-14 | B : <remarque> |
+| 2026-12-18 | T4 : jeux d'essai du niveau 1 sur le code de B (R3 et R4) | <hash T4> | N1-15 à N1-24 | Relu le code de B : <remarque> |
+
 
 
 ## Difficultés rencontrées
