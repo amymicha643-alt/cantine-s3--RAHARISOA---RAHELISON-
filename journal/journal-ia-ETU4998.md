@@ -21,3 +21,4 @@ Une ligne par demande.
 
 - Réponse de l'IA incomplète : le `render` de la route POST était vide. Je l'ai vu en lisant le code. Je l'ai complété avec les clés de la route `GET /`.
 - Ce que je sais expliquer seule : `dateValide` refuse le 2026-02-30. Elle reformate la date et la compare au texte saisi.
+
