@@ -4,10 +4,10 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RAHARISOA Amy| ETU4998 |amymicha-alt |
+| Étudiant B |RAHELISON Nambinintsoa Nicolas | ETU4996 |Nicolas495-blip |
 
-Adresse du dépôt public : 
+Adresse du dépôt public : https://github.com/amymicha643-alt/cantine-s3--RAHARISOA---RAHELISON-
 
 ---
 
@@ -88,12 +88,18 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
+1. Le navigateur peut être contourné. Le serveur doit donc vérifier lui-même, sinon des valeurs fausses (« abc », « 2026-02-30 ») seraient enregistrées.
+
+2. Dans la requête SQL de disponibilité, avec `statut = 'confirmee'`. Si on l'oubliait, des jours seraient « complets » à tort et Mme Hanta refuserait des clients.
+
+3. Pour avoir toujours le même message. Exemple : nom vide (R1) et début le jour même (R3) : seul R1 s'affiche.
+
+
 
 ### Niveau 2
 
-1. 
-2. 
-3. 
+1. Les nombres à virgule ne sont pas exacts : `0.1 + 0.2 == 0.3` donne `false` en PHP. Les entiers sont exacts, donc mieux pour l'argent.
+
+2. Pour garder l'historique. Avec une suppression, on perdrait le montant d'origine et le remboursement.
+
+3. Pour que les tests donnent toujours le même résultat et pour tester n'importe quelle date sans attendre.
