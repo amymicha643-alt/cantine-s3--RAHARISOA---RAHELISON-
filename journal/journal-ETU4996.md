@@ -13,7 +13,8 @@
 | 2026-12-18 15:42 | Lecture du code de A (T1, T2) et recherche de l'endroit où écrire mon travail |a4c2783| | B a relu A|
 | 2026-12-18 15:42| T3 : délai R3 et disponibilité R4 (`src/Disponibilite.php`, appel dans `public/index.php`) |a4c2783| N1-15 à N1-24 | A |
 | 2026-12-18 16:05| T5 : calcul du montant R5, R6, R7 (`src/Calcul.php`, appel dans `public/index.php`) |8e21853| N2-01 à N2-09 | A : relir index.php |
-
+| 2026-12-18 | T7 : jeux d'essai du niveau 2 en croisé (je teste R8 de A) et réponses aux questions dans `NOTES.md` | <hash T7> | N2-10 à N2-19 | B a relu A : test avec les donnees |
+| 2026-12-18 | T8 : journaux finaux, étiquette `niveau-2`, vérification du dépôt en ligne |f7e1bd7| | A : teste code |
 ## Difficultés rencontrées
 
 - **Fonction `controlerR3`.** Elle m'a posé des difficultés : il fallait calculer l'écart en jours entre la date du jour et le premier jour de la réservation. Solution : comprendre le calcul de l'écart avec `diff`, puis le tester sur N1-15 à N1-17.
